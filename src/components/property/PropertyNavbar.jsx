@@ -6,7 +6,7 @@ import rentalIcon from "../../assets/home/rentalicon.svg";
 import rentalShopIcon from "../../assets/home/industrialSpaceIcon.svg";
 import rentalOfficeIcon from "../../assets/home/rentalOfficeIcon.svg";
 import resaleIcon from "../../assets/home/resaleicon.svg";
-import leaseIcon from "../../assets/home/leaseIcon.svg";
+import leaseIcon from "../../assets/home/leaseicon.svg";
 import rowHouseIcon from "../../assets/home/rowhouseicon.svg";
 import farmHouseIcon from "../../assets/home/farmhouseicon.svg";
 import farmLandIcon from "../../assets/home/farmLandIcon.svg";
